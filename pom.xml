@@ -33,7 +33,7 @@
 							-parameters
 						</compilerArg>
                     </compilerArgs>
-                    <!-- 从JDK 23开始，很多场景需要显式在`maven-compiler-plugin`的`annotationProcessorPaths` 声明lombok，否则javac不会跑它；模块项目（`module-info.java`）也更容易踩这个坑 -->
+                    <!-- 从JDK23开始，很多场景需要显式在`maven-compiler-plugin`的`annotationProcessorPaths`声明lombok，否则javac不会跑它；模块项目（`module-info.java`）也更容易踩这个坑 -->
                     <annotationProcessorPaths>
 			            <path>
 			                <groupId>org.projectlombok</groupId>
